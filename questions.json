@@ -1,0 +1,241 @@
+{
+  "heading": "C, Q, K Sound",
+  "topics": [
+    {
+      "heading": "C, Q, K Sound",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Which word uses QU to sound like /k/?",
+          "options": [
+            {"text": "Liquid", "sound": "./assests/sounds/liquid.mp3"},
+            {"text": "Mosque", "sound": "./assests/sounds/mosque.mp3"},
+            {"text": "Quilt", "sound": "./assests/sounds/quilt.mp3"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 2,
+          "question": "Which word uses QU in the usual /kw/ way?",
+          "options": [
+            {"text": "Quarrel", "sound": "./assests/sounds/quarrel.mp3"},
+            {"text": "Antique", "sound": "./assests/sounds/antique.mp3"},
+            {"text": "Unique", "sound": "./assests/sounds/unique.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 3,
+          "question": "Which word uses K after a long vowel?",
+          "options": [
+            {"text": "Hiking", "sound": "./assests/sounds/hiking.mp3"},
+            {"text": "Trick", "sound": "./assests/sounds/trick.mp3"},
+            {"text": "Backpack", "sound": "./assests/sounds/backpack.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 4,
+          "question": "Which word uses 'c' to make the /s/ sound at the start?",
+          "options": [
+            {"text": "Circus", "sound": "./assests/sounds/circus.mp3"},
+            {"text": "Cuddle", "sound": "./assests/sounds/cuddle.mp3"},
+            {"text": "Castle", "sound": "./assests/sounds/castle.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 5,
+          "question": "Which word has a hard /k/ sound at the beginning?",
+          "options": [
+            {"text": "Centipede", "default":"Option1", "sound": "./assests/sounds/centipede.mp3"},
+            {"text": "Kindness","default":"Option2", "sound": "./assests/sounds/kindness.mp3"},
+            {"text": "Ceiling","default":"Option3", "sound": "./assests/sounds/ceiling.mp3"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 6,
+          "question": "Which word has 'qu' making a /kw/ sound?",
+          "options": [
+            {"text": "Quantity", "sound": "./assests/sounds/quantity.mp3"},
+            {"text": "Mosque", "sound": "./assests/sounds/mosque.mp3"},
+            {"text": "Mystique", "sound": "./assests/sounds/mystique.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 7,
+          "question": "In which word does 'c' make the /k/ sound at the start?",
+          "options": [
+            {"text": "Cactus", "sound": "./assests/sounds/cactus.mp3"},
+            {"text": "Center", "sound": "./assests/sounds/center.mp3"},
+            {"text": "Cereal", "sound": "./assests/sounds/cereal.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 8,
+          "question": "Which word spells the /k/ sound at the end with 'ck'?",
+          "options": [
+            {"text": "Take", "sound": "./assests/sounds/take.mp3"},
+            {"text": "Unique", "sound": "./assests/sounds/unique.mp3"},
+            {"text": "Attack", "sound": "./assests/sounds/attack.mp3"}
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 9,
+          "question": "In which word does 'qu' make a /k/ sound, not /kw/?",
+          "options": [
+            {"text": "Quiz", "sound": "./assests/sounds/quiz.mp3"},
+            {"text": "Conquer", "sound": "./assests/sounds/conquer.mp3"},
+            {"text": "Quiver", "sound": "./assests/sounds/quiver.mp3"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 10,
+          "question": "Which of these words uses 'c' with a soft /s/ sound?",
+          "options": [
+            {"text": "Bicycle", "sound": "./assests/sounds/bicycle.mp3"},
+            {"text": "Character", "sound": "./assests/sounds/character.mp3"},
+            {"text": "Chemical", "sound": "./assests/sounds/chemical.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 11,
+          "question": "Which word has a hard 'c' (/k/) followed by a consonant?",
+          "options": [
+            {"text": "Crayon", "sound": "./assests/sounds/crayon.mp3"},
+            {"text": "Celery", "sound": "./assests/sounds/celery.mp3"},
+            {"text": "Ceiling", "sound": "./assests/sounds/ceiling.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 12,
+          "question": "Which word uses 'qu' where the 'u' is silent and only the /k/ sound is heard?",
+          "options": [
+            {"text": "Conquer", "sound": "./assests/sounds/conquer.mp3"},
+            {"text": "Quiz", "sound": "./assests/sounds/quiz.mp3"},
+            {"text": "Quote", "sound": "./assests/sounds/quote.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 13,
+          "question": "Which word starts with 'qu' pronounced /kw/?",
+          "options": [
+            {"text": "Conquer", "sound": "./assests/sounds/conquer.mp3"},
+            {"text": "Quantity", "sound": "./assests/sounds/quantity.mp3"},
+            {"text": "Bouquet", "sound": "./assests/sounds/bouquet.mp3"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 14,
+          "question": "Which word has a /k/ sound in the middle, spelled with 'k'?",
+          "options": [
+            {"text": "Volcano", "default":"Option1", "sound": "./assests/sounds/volcano.mp3"},
+            {"text": "Baking", "default":"Option2", "sound": "./assests/sounds/baking.mp3"},
+            {"text": "Magic", "default":"Option3", "sound": "./assests/sounds/magic.mp3"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 15,
+          "question": "Which word has 'c' making the soft /s/ sound before an 'i'?",
+          "options": [
+            {"text": "Circuit", "default":"Option1", "sound": "./assests/sounds/circuit.mp3"},
+            {"text": "Candle", "default":"Option2", "sound": "./assests/sounds/candle.mp3"},
+            {"text": "Cartoon", "default":"Option3", "sound": "./assests/sounds/cartoon.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 16,
+          "question": "In which word does 'c' make the hard /k/ sound followed by 'o'?",
+          "options": [
+            {"text": "Coconut", "sound": "./assests/sounds/coconut.mp3"},
+            {"text": "Ceiling", "sound": "./assests/sounds/ceiling.mp3"},
+            {"text": "Cinema", "sound": "./assests/sounds/cinema.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 17,
+          "question": "Which word spells /k/ at the end with 'k' after a long vowel?",
+          "options": [
+            {"text": "Rock", "sound": "./assests/sounds/rock.mp3"},
+            {"text": "Soak", "sound": "./assests/sounds/soak.mp3"},
+            {"text": "Trick", "sound": "./assests/sounds/trick.mp3"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 18,
+          "question": "Which word has 'qu' pronounced like /kw/ at the start?",
+          "options": [
+            {"text": "Quarter", "default":"Option1", "sound": "./assests/sounds/quarter.mp3"},
+            {"text": "Unique", "default":"Option2", "sound": "./assests/sounds/unique.mp3"},
+            {"text": "Bouquet", "default":"Option3", "sound": "./assests/sounds/bouquet.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 19,
+          "question": "Which word uses 'ck' correctly at the end of a short vowel word?",
+          "options": [
+            {"text": "Sneak", "default":"Option1", "sound": "./assests/sounds/sneak.mp3"},
+            {"text": "Bike", "default":"Option2", "sound": "./assests/sounds/bike.mp3"},
+            {"text": "Backpack", "default":"Option3", "sound": "./assests/sounds/backpack.mp3"}
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 20,
+          "question": "Which word has the /k/ sound spelled with 'k' after a long vowel?",
+          "options": [
+            {"text": "Freak", "sound": "./assests/sounds/freak.mp3"},
+            {"text": "Clock", "sound": "./assests/sounds/clock.mp3"},
+            {"text": "Duck", "sound": "./assests/sounds/duck.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 21,
+          "question": "What does the word peculiar mean?",
+          "options": [
+            {"text": "Normal or ordinary "},
+            {"text": "Strange or unusual"},
+            {"text": "Happy or cheerful"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 22,
+          "question": "The word gasped means:",
+          "options": [
+            {"text": "Took a short, quick breath out of surprise or fear "},
+            {"text": "Laughed loudly and happily"},
+            {"text": "Spoke softly to someone"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 23,
+          "question": "What does the idiom the eleventh hour mean? ",
+          "options": [
+            {"text": "Finishing something very early "},
+            {"text": "Doing something at the last possible moment "},
+            {"text": "Working on something all day long"}
+          ],
+          "answer": 1
+        }
+      ]
+      
+    }
+  ]
+}
